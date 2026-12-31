@@ -4,7 +4,7 @@ As part of my business analyst experience, I help create the initial UI/UX wiref
 
 # Online Business Design/Development
 I developed the e-commerce platform for OriginalHandmadeArt.com. 
-- https://originalhandmadeart.com/
+- Website: https://originalhandmadeart.com/
 
 I also built and maintain Country Spirit Shop's website and online shop catalog, as well as helped optimize the Google Business Profile and currently manage the social media for Country Spirit Shop.
 - Website: https://www.countryspiritshop.com/
