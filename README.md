@@ -7,10 +7,10 @@ I developed the e-commerce platform for OriginalHandmadeArt.com.
 - https://originalhandmadeart.com/
 
 I also built and maintain Country Spirit Shop's website and online shop catalog, as well as helped optimize the Google Business Profile and currently manage the social media for Country Spirit Shop.
-- https://www.countryspiritshop.com/
-- https://github.com/aaravpherwani/countryspiritshop-catalog
-- https://share.google/wz4WZi4TAYX5HopcZ
-- https://www.instagram.com/countryspiritshop/
+- Website: https://www.countryspiritshop.com/
+- Catalog Repository: https://github.com/aaravpherwani/countryspiritshop-catalog
+- Google Business Profile: https://share.google/wz4WZi4TAYX5HopcZ
+- Instagram Profile: https://www.instagram.com/countryspiritshop/
 
 # VEX/RECF Robotics
 For my robotics team, I primarily contribute to the coding side as a programmer, using C++ with PROS (Purdue Robotics Operating System) to develop autonomous programs and driver-control functionality. Last year, our autonomous code was unreliable, so we began using odometry sensors and PID (Proportional-Integral-Derivative) algorithms to improve navigation accuracy by measuring movement and automatically correcting errors when the autonomous function goes off track. Currently, our team is building a robot to collect, stack, lift, and place different pins during 2v2 matches for the RECF Achieve Robotics Competition: Pinnacle.
