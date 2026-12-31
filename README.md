@@ -4,12 +4,12 @@ CCEC (Community & Citywide Education Councils) Candidacy Application
 
 # Online Business Design/Development
 I developed the e-commerce platform for OriginalHandmadeArt.com. 
-https://originalhandmadeart.com/
+- https://originalhandmadeart.com/
 I also built and maintain Country Spirit Shop's website and online shop catalog, as well as helped optimize the Google Business Profile and currently manage the social media for Country Spirit Shop.
-https://www.countryspiritshop.com/
-https://github.com/aaravpherwani/countryspiritshop-catalog
-https://share.google/wz4WZi4TAYX5HopcZ
-https://www.instagram.com/countryspiritshop/
+- https://www.countryspiritshop.com/
+- https://github.com/aaravpherwani/countryspiritshop-catalog
+- https://share.google/wz4WZi4TAYX5HopcZ
+- https://www.instagram.com/countryspiritshop/
 
 # Independent AI/Software Research Projects   
 I'm also still developing my AI/software projects, including a smart phishing detector, Unscammable AI, that I will write documentation for soon and an app sim for cAIR.
