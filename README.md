@@ -1,6 +1,6 @@
-# Business Analyst Intern
+# Professional Experience
 As part of my business analyst experience, I help create the initial UI/UX wireframes and develop AI-assisted interactive prototypes before projects move into development. For example, I worked on an HTML Prototype for the NYC Department of Education: CCEC (Community & Citywide Education Councils) Candidacy Application
-- GitHub Link soon
+- Repository Link: soon
 
 # Online Business Design/Development
 I developed the e-commerce platform for OriginalHandmadeArt.com. 
